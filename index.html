@@ -563,7 +563,7 @@ alt="Calculator Screenshot">
 
     <h3>Calculator</h3>
 
-    <p>A simple website created using HTML and CSS.</p>
+    <p>An interactive calculator built using HTML, CSS and JavaScript.</p>
 
     <p><strong>Additional Project:</strong> Interactive Calculator built using HTML, CSS and JavaScript.</p>
 
@@ -578,17 +578,6 @@ alt="Calculator Screenshot">
     </a>
 </div>
 
-<div class="project-card">
-<h3>My Portfolio Website</h3>
-<p>A personal website to showcase my skills.</p>
-<a href="#home" class="project-btn">View Project</a>
-</div>
-
-<div class="project-card">
-<h3>My Learning Journey</h3>
-<p>I am learning web development step by step.</p>
-<a href="#" class="project-btn">Learn more</a>
-</div>
 
 
 <div class="project-card">
@@ -649,19 +638,18 @@ alt="Calculator Screenshot">
         Visit My GitHub Profile
     </a>
 </p>
-<form id="contactForm">
-
+<form id="contactForm"
+      action="https://formsubmit.co/sheetalkaur7036@gmail.com"
+      method="POST">
+<input type="hidden" name="_subject" value="New Portfolio Contact Message">
 <label for="name">Your Name</label>
-<input type="text" id="name" placeholder="Enter your name" required>
-
+<input type="text" id="name" name="name" placeholder="Enter your name" required>
 <label for="email">Your Email</label>
-<input type="email" id="email" placeholder="Enter your email" required>
-
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
 <label for="message">
     Your Message (0 / 500 characters)
 </label>
-<textarea id="message" placeholder="Enter your message..." maxlength="500" required></textarea>
-
+<textarea id="message" name="message" placeholder="Enter your message..." maxlength="500" required></textarea>
 <button type="submit">Send Message</button>
 <button type="reset">Reset</button>
 
@@ -693,19 +681,6 @@ messageInput.addEventListener("input", function() {
 });
 
 // Submit form
-function sendMessage(event) {
-    event.preventDefault();
-
-    alert("Your message has been submitted successfully!");
-
-    contactForm.reset();
-
-    messageLabel.textContent =
-        "Your Message (0 / 500 characters)";
-}
-
-// Connect submit event
-contactForm.addEventListener("submit", sendMessage);
 
 // Reset counter when Reset button is clicked
 contactForm.addEventListener("reset", function() {
